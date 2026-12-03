@@ -1,0 +1,52 @@
+@import 'tailwindcss';
+
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+@source '../../storage/framework/views/*.php';
+@source '../views/**/*.blade.php';
+
+@theme {
+    --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, -apple-system, sans-serif;
+    --font-serif: "Newsreader", "Playfair Display", Georgia, serif;
+    --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+
+    /* Bimo Signature Botanical Palette: Sage Green, Warm Cream & Charcoal */
+    --color-paper: #FBFAF6;
+    --color-cream: #F3F0E8;
+    --color-cream-deep: #E5E1D6;
+    --color-forest: #263C32;
+    --color-forest-hover: #355244;
+    --color-sage: #DFE6D9;
+    --color-sage-mid: #C8D7C5;
+    --color-sage-dark: #63816A;
+    --color-ink: #343A35;
+    --color-muted: #6C7269;
+
+    --shadow-card: 0 12px 32px -12px rgba(38, 60, 50, 0.08);
+    --shadow-card-hover: 0 20px 40px -12px rgba(38, 60, 50, 0.14);
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+section {
+    scroll-margin-top: 5.5rem;
+}
+
+.editorial-card {
+    background: #FFFFFF;
+    border: 1px solid #E5E1D6;
+    box-shadow: var(--shadow-card);
+    transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+}
+
+.editorial-card:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--shadow-card-hover);
+    border-color: #C8D7C5;
+}
+
+::selection {
+    background-color: #DFE6D9;
+    color: #263C32;
+}
